@@ -75,13 +75,3 @@ Download from [AWS CLI Official Site](https://aws.amazon.com/cli/)
 Now you can see your profile with default profile name.
 
 ![VS Code Profile](https://i.imgur.com/xUO4FQG.png)
-```
-
-### Key Adaptations for Markdown:
-- **Images**: Directly embedded using `![]()` syntax.
-- **Code Blocks**: Using triple backticks ``` to enclose JSON or other code snippets.
-- **Text Formatting**: Using Markdown headers, bold, and italics for organizing content.
-- **Links**: Direct links to resources or more information.
-- **Safety Notice**: Added a disclaimer for key security as part of best practices.
-
-This conversion keeps the core content and instructional intent intact while formatting it for GitHub Wiki's capabilities and limitations.
