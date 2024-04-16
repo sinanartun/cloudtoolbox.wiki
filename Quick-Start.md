@@ -2,17 +2,10 @@
 
 ## How to setup your computer to Monitor AWS Services
 
+
 ### Step 1: Select AWS Services to Monitor
 
-- **VPC**
-- **S3**
-- **EC2**
-- **Lambda**
-- **ECS**
-- **ECR**
-- **RDS**
-- **DynamoDB**
-- **Redshift**
+![Select Services](https://i.imgur.com/a3nJe4U.png)
 
 ---
 
